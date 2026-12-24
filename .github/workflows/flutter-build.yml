@@ -11,8 +11,6 @@ on:
       publish-update-metadata:
         type: boolean
         default: false
-
-on:
   workflow_call:
     inputs:
       upload-artifact:
